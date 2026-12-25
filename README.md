@@ -2,7 +2,7 @@
 
 macOS 屏幕共享的 Windows 客户端：在 Windows 上查看和控制 Mac。
 
-这个仓库只放安装包。请在 [Releases](../../releases/latest) 下载 `Macorca-<版本>-setup.exe`。
+这个仓库只放安装包。请在 [Releases](../../releases/latest) 下载 `Macorca-<版本>-setup.exe`。各版本的变化见 [更新记录](CHANGELOG.md)。
 
 - 需要 64 位 Windows 10（1809）或更新的系统，Mac 上要打开“系统设置 → 通用 → 共享 → 屏幕共享”。
 - 只为当前用户安装，不需要管理员权限。
@@ -15,7 +15,7 @@ macOS 屏幕共享的 Windows 客户端：在 Windows 上查看和控制 Mac。
 
 A Windows client for macOS Screen Sharing: see and control a Mac from Windows.
 
-This repository holds only the installers. Download `Macorca-<version>-setup.exe` from [Releases](../../releases/latest).
+This repository holds only the installers. Download `Macorca-<version>-setup.exe` from [Releases](../../releases/latest). What changed in each version is in the [changelog](CHANGELOG.md).
 
 - Needs 64-bit Windows 10 (1809) or later. On the Mac, turn on System Settings → General → Sharing → Screen Sharing.
 - Installs for the current user, without administrator rights.
