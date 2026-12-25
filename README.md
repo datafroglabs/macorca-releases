@@ -1,3 +1,5 @@
+<img src="icon.png" width="96" alt="">
+
 # Macorca
 
 [简体中文](README.zh-CN.md)
