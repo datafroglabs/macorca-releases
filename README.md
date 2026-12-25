@@ -1,25 +1,72 @@
 # Macorca
 
-macOS 屏幕共享的 Windows 客户端：在 Windows 上查看和控制 Mac。
+[简体中文](README.zh-CN.md)
 
-这个仓库只放安装包。请在 [Releases](../../releases/latest) 下载 `Macorca-<版本>-setup.exe`。各版本的变化见 [更新记录](CHANGELOG.md)。
+See and control your Mac from a Windows PC. Macorca connects to the Screen Sharing that is built into macOS, so there is nothing to install on the Mac.
 
-- 需要 64 位 Windows 10（1809）或更新的系统，Mac 上要打开“系统设置 → 通用 → 共享 → 屏幕共享”。
-- 只为当前用户安装，不需要管理员权限。
-- 安装包没有代码签名证书，Windows 第一次运行时可能会提示“未知发布者”。
-- 0.1.1 起，程序会检查新版本，点“更新”后才下载安装。检查时只发送程序的版本号，可以在设置里关闭。
+**[Download the latest version](../../releases/latest)** · [Changelog](CHANGELOG.md)
 
-每个版本都附有所用 FFmpeg（LGPL）和 nv-codec-headers 的源码压缩包，许可声明在安装目录的 `licenses` 文件夹里。`latest.json` 供程序检查更新，不用下载。
+## Features
 
----
+### Connect
 
-A Windows client for macOS Screen Sharing: see and control a Mac from Windows.
+- Finds the Macs on your local network and in your Tailscale network. You can also add one by its address.
+- Shows the Macs you have connected to as cards, each with the last picture of its screen. With a saved password, one click connects.
+- Keeps passwords in Windows Credential Manager.
+- If the connection is lost, one click reconnects in the same window.
 
-This repository holds only the installers. Download `Macorca-<version>-setup.exe` from [Releases](../../releases/latest). What changed in each version is in the [changelog](CHANGELOG.md).
+### Picture
 
-- Needs 64-bit Windows 10 (1809) or later. On the Mac, turn on System Settings → General → Sharing → Screen Sharing.
-- Installs for the current user, without administrator rights.
-- The installer has no code signing certificate, so Windows may warn about an unknown publisher the first time.
-- From 0.1.1 on, the program looks for new versions and installs one only after you click Update. The check sends nothing but the version of the program and can be turned off in the settings.
+- Sharp HEVC video in full color (4:4:4), decoded by an NVIDIA graphics card, or by the processor on other PCs. Or turn video off for a lossless picture, with slower motion.
+- The resolution of the Mac follows the size of the window. You can also choose a fixed resolution or the Mac's own displays, for all Macs or for each one.
+- Fit the picture to the window or show it at its actual size, in a window or in full screen. High-DPI screens are supported.
 
-Every release includes the source archives of the FFmpeg (LGPL) and nv-codec-headers versions it uses; the licenses are in the `licenses` folder of the installation. `latest.json` is for the program's update check; you do not need it.
+### Keyboard and mouse
+
+- Sends system shortcuts such as Win and Alt+F4 to the Mac. You can give the keyboard or the mouse back to Windows at any time.
+- You choose how the Alt and Win keys map to Command and Option.
+- A floating toolbar holds the common actions. Drag it to the left or right side of the window, and it stays there.
+
+### Clipboard and files
+
+- Copy text and images on one computer and paste them on the other.
+- Drag files and folders from Windows into the window to copy them to the Mac.
+
+### App
+
+- English and Simplified Chinese, with a light and a dark theme that follow Windows.
+- Tells you about new versions, and installs one only after you click Update.
+
+## Requirements
+
+- 64-bit Windows 10 (version 1809) or later
+- A Mac with Screen Sharing turned on, and the username and password of an account on it
+
+## Get started
+
+1. On the Mac, open **System Settings → General → Sharing** and turn on **Screen Sharing**.
+2. On the PC, download `Macorca-<version>-setup.exe` from the [latest release](../../releases/latest) and run it. It needs no administrator rights. The installer is not code-signed, so Windows may warn about an unknown publisher.
+3. Open Macorca, click your Mac or **Add**, and sign in with your Mac account.
+
+## Keyboard shortcuts
+
+| Keys | Action |
+|---|---|
+| Ctrl+Alt+Shift+F | Enter or leave full screen |
+| Ctrl+Alt+Shift+G | Give the keyboard to the Mac or keep it on Windows |
+| Ctrl+Alt+Shift+M | Use the toolbar with the keyboard: Tab and arrow keys to move, Enter or Space to select, Esc to leave |
+
+Alt+Tab switches between Windows programs while Macorca is in a window, and goes to the Mac in full screen.
+
+## Not supported yet
+
+- Sound from the Mac
+- Copying files from the Mac to Windows
+
+## Privacy
+
+Passwords and the last pictures stay on your PC. You can turn the pictures off in the settings. The update check sends only the version of Macorca, and you can turn it off too.
+
+## Licenses
+
+The licenses of the open source software in Macorca are in the `licenses` folder of the installation. The source code of FFmpeg (LGPL) and nv-codec-headers is attached to every release.
