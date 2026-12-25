@@ -1,3 +1,5 @@
+<img src="icon.png" width="96" alt="">
+
 # Macorca
 
 [English](README.md)
