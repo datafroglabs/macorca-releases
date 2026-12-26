@@ -33,6 +33,8 @@ See and control your Mac from a Windows PC. Macorca connects to the Screen Shari
 
 - Copy text and images on one computer and paste them on the other.
 - Drag files and folders from Windows into the window to copy them to the Mac.
+- Drag files and folders from Finder to the Windows desktop or File Explorer. In full screen, drop them on the card inside the window and choose a folder.
+- Keep the connection open until the copy finishes. Windows needs temporary disk space for the files. Symbolic links are unsupported. Mac resource forks and metadata are omitted.
 
 ### App
 
@@ -63,7 +65,6 @@ Alt+Tab switches between Windows programs while Macorca is in a window, and goes
 ## Not supported yet
 
 - Sound from the Mac
-- Copying files from the Mac to Windows
 
 ## Privacy
 
