@@ -2,6 +2,13 @@
 
 [简体中文](CHANGELOG.zh-CN.md)
 
+## 0.2.1 - 2026-12-26
+
+- Press and release Ctrl+Alt to switch keyboard control between Windows and the Mac. Press Ctrl+Alt+Enter to toggle full screen. When Windows has the keyboard, press Tab in the viewer to focus the toolbar.
+- Drag the toolbar anywhere in the window. Move the grip to the top for a horizontal row or to either side for a vertical column. The bottom edge keeps the current layout. Macorca remembers the position and orientation.
+- After an update, the installer shows the new version and lets you launch Macorca or close the installer.
+- If a connection to a saved Mac fails, its card shows which Mac failed to connect and a message explains why.
+
 ## 0.2.0 - 2026-12-26
 
 - Drag files and folders from Finder to the Windows desktop or File Explorer. You can copy several items at once.
