@@ -2,6 +2,12 @@
 
 [简体中文](CHANGELOG.zh-CN.md)
 
+## 0.2.0 - 2026-12-26
+
+- Drag files and folders from Finder to the Windows desktop or File Explorer. You can copy several items at once.
+- In full screen, drop files on the card inside the window and choose where to save them on Windows. You can track progress and cancel the transfer.
+- If the picture stops rendering, Macorca now closes the old connection and stops syncing the clipboard before you reconnect.
+
 ## 0.1.3 - 2026-12-25
 
 - The program looks for a new version every time it opens instead of once a day, so you see a release soon after it is out.
