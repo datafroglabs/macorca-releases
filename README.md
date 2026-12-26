@@ -27,7 +27,7 @@ See and control your Mac from a Windows PC. Macorca connects to the Screen Shari
 
 - Sends system shortcuts such as Win and Alt+F4 to the Mac. You can give the keyboard or the mouse back to Windows at any time.
 - You choose how the Alt and Win keys map to Command and Option.
-- A floating toolbar holds the common actions. Drag it to the left or right side of the window, and it stays there.
+- Drag the toolbar by its grip anywhere in the window. Move the grip to the top for a horizontal row or to either side for a vertical column. The bottom edge keeps the current layout. Macorca remembers the position and orientation.
 
 ### Clipboard and files
 
@@ -39,7 +39,7 @@ See and control your Mac from a Windows PC. Macorca connects to the Screen Shari
 ### App
 
 - English and Simplified Chinese, with a light and a dark theme that follow Windows.
-- Tells you about new versions, and installs one only after you click Update.
+- Tells you about new versions, and installs one only after you click Update. When the update finishes, you can see the installed version and choose to launch Macorca or close the installer.
 
 ## Requirements
 
@@ -56,9 +56,10 @@ See and control your Mac from a Windows PC. Macorca connects to the Screen Shari
 
 | Keys | Action |
 |---|---|
-| Ctrl+Alt+Shift+F | Enter or leave full screen |
-| Ctrl+Alt+Shift+G | Give the keyboard to the Mac or keep it on Windows |
-| Ctrl+Alt+Shift+M | Use the toolbar with the keyboard: Tab and arrow keys to move, Enter or Space to select, Esc to leave |
+| Ctrl+Alt | Press and release both keys on their own to switch the keyboard between the Mac and Windows |
+| Ctrl+Alt+Enter | Enter or leave full screen |
+
+While Windows has the keyboard and the viewer has focus, press Tab to focus the toolbar. Use Tab or the arrow keys to move, Enter or Space to select, and Esc to leave.
 
 Alt+Tab switches between Windows programs while Macorca is in a window, and goes to the Mac in full screen.
 
