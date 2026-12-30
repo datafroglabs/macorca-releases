@@ -2,6 +2,10 @@
 
 [简体中文](CHANGELOG.zh-CN.md)
 
+## 0.2.3 - 2026-12-31
+
+- A left click on the keyboard or display button in the toolbar now switches at once: the keyboard between the Mac and Windows, the picture between fitting the window and its actual size. A right click opens the menu, where you choose how the Alt and Win keys map, the picture size, and whether the Mac's resolution follows the window.
+
 ## 0.2.2 - 2026-12-31
 
 - A saved Mac no longer appears a second time under Nearby after you rename it or its address on the local network changes. Its card shows the new name and address. For Macs saved with an earlier version, connect once with this version first.
