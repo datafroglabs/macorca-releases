@@ -2,6 +2,10 @@
 
 [简体中文](CHANGELOG.zh-CN.md)
 
+## 0.2.2 - 2026-12-31
+
+- A saved Mac no longer appears a second time under Nearby after you rename it or its address on the local network changes. Its card shows the new name and address. For Macs saved with an earlier version, connect once with this version first.
+
 ## 0.2.1 - 2026-12-26
 
 - Press and release Ctrl+Alt to switch keyboard control between Windows and the Mac. Press Ctrl+Alt+Enter to toggle full screen. When Windows has the keyboard, press Tab in the viewer to focus the toolbar.
